@@ -9,10 +9,7 @@ type Props = {
   isTemp?: boolean;
 };
 
-export const TodoItem: React.FC<Props> = ({
-  todo,
-  isTemp = false,
-}) => {
+export const TodoItem: React.FC<Props> = ({ todo, isTemp = false }) => {
   return (
     <div
       data-cy="Todo"
@@ -34,11 +31,7 @@ export const TodoItem: React.FC<Props> = ({
         {todo.title}
       </span>
 
-      <button
-        type="button"
-        className="todo__remove"
-        data-cy="TodoDelete"
-      >
+      <button type="button" className="todo__remove" data-cy="TodoDelete">
         ×
       </button>
 
